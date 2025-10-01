@@ -1,0 +1,4 @@
+If you want to monitor your property’s perimeter, see who’s at the gate, or capture evidence in case of incidents, then you need high-quality[ **exterior surveillance cameras in Athens TX**](https://securitysolutionsofathens.com/).
+ At Security Solutions of Athens, we offer weatherproof, high-definition outdoor cameras with infrared night vision and mobile access. From driveways to backyards, we’ll help you cover every vulnerable spot with precision placement and smart alerts.
+ Our solutions work seamlessly with your home alarm or automation systems, offering 360° protection and total visibility. Don’t wait until something goes wrong—be prepared with the best.
+ Explore our outdoor security packages on the[ **official website**](https://securitysolutionsofathens.com/) today.
